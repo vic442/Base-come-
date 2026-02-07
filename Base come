@@ -1,0 +1,16 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.20;
+
+contract MyFirstBaseContract {
+    string public message;
+
+    // The constructor runs once when the contract is deployed
+    constructor(string memory _initialMessage) {
+        message = _initialMessage;
+    }
+
+    // Function to update the message
+    function updateMessage(string memory _newMessage) public {
+        message = _newMessage;
+    }
+}
